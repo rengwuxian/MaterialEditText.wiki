@@ -85,3 +85,5 @@
   ```
   
   ![CustomErrorColor](https://github.com/rengwuxian/MaterialEditText/blob/master/images/custom_error.jpg)
+
+## AutoCompleteTextView support: Just use `MaterialAutoCompleteTextView` instead of `MaterialEditText`.
