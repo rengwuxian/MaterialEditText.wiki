@@ -86,6 +86,32 @@
   
   ![CustomErrorColor](https://github.com/rengwuxian/MaterialEditText/blob/master/images/custom_error.jpg)
 
+7. **Helper Text and Error Text**
+
+  ![HelperTextAndErrorText](https://github.com/rengwuxian/MaterialEditText/blob/master/images/helper_text_and_error_text.jpg)
+
+  helper text:
+
+  ```java
+  app:helperText="Integer"
+  ```
+
+  error text:
+
+  just use original `setError(CharSequence error)` in java code.
+
+  regex check:
+
+  ```java
+  validationEditText.isValid("\\d+");
+  ```
+
+  regex validate with error text setting:
+
+  ```java
+  validationEditText.validate("\\d+", "Only Integer Valid!");
+  ```
+
 ## AutoCompleteTextView support
 
 Just use `MaterialAutoCompleteTextView` instead of `MaterialEditText`.
