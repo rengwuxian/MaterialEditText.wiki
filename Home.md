@@ -50,6 +50,14 @@
   ```
   
   ![HighlightFloatingLabel](https://github.com/rengwuxian/MaterialEditText/blob/master/images/highlight.jpg)
+
+  custom floating label text:
+  
+  ```java
+  app:floatingLabelText="XXX"
+  ```
+
+  ![CustomFloatingLabelText](./images/custom_floating_label_text.png)
   
 5. **Single Line Ellipsis**
 
@@ -111,6 +119,16 @@
   ```java
   validationEditText.validate("\\d+", "Only Integer Valid!");
   ```
+
+8. **Custom accent typeface**
+
+  floating label, error/helper text, character counter, etc.
+
+  ```java
+  app:accentTypeface="fonts/Roboto-LightItalic.ttf"
+  ```
+
+  ![CustomAccentTypeface](./images/custom_accent_typeface.png)
 
 ## AutoCompleteTextView support
 
