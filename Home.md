@@ -57,7 +57,7 @@
   app:floatingLabelText="XXX"
   ```
 
-  ![CustomFloatingLabelText](./images/custom_floating_label_text.png)
+  ![CustomFloatingLabelText](https://github.com/rengwuxian/MaterialEditText/blob/master/images/custom_floating_label_text.png)
   
 5. **Single Line Ellipsis**
 
@@ -128,7 +128,7 @@
   app:accentTypeface="fonts/Roboto-LightItalic.ttf"
   ```
 
-  ![CustomAccentTypeface](./images/custom_accent_typeface.png)
+  ![CustomAccentTypeface](https://github.com/rengwuxian/MaterialEditText/blob/master/images/custom_accent_typeface.png)
 
 ## AutoCompleteTextView support
 
