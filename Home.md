@@ -130,6 +130,31 @@
 
   ![CustomAccentTypeface](https://github.com/rengwuxian/MaterialEditText/blob/master/images/custom_accent_typeface.png)
 
+9. **Hide Underline**
+
+  ```java
+  app:hideUnderline="true"
+  ```
+
+  ![HideUnderLine](https://github.com/rengwuxian/MaterialEditText/blob/master/images/hide_underline.png)
+
+10. **Validation**
+
+  This will automatically show the error text.
+
+  One-off validation:
+
+  ```java
+  et.validateWith(new RegexpValidator("Only Integer Valid!", "\\d+"));
+  ```
+
+  Complex:
+  ```java
+  et.addValidator(new CustomValidator1())
+        .addValidator(new CustomValidator2())
+        .addValidator(new RegexpValidator("Only Integer Valid!", "\\d+"));
+  ```
+
 ## AutoCompleteTextView support
 
 Just use `MaterialAutoCompleteTextView` instead of `MaterialEditText`.
