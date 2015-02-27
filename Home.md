@@ -64,17 +64,18 @@
   
   ![SingLineEllipsis](https://github.com/rengwuxian/MaterialEditText/raw/master/images/ellipsis.png)
   
-5. **Max Characters**
+5. **Min and Max Characters**
 
   Use `app:maxCharacters` in xml or `setMaxCharacters()` in java code to set the max characters count. The bottom line will turn red when exceeding max characters. 0, as default, means no max characters. You can also customize the error color using `app:errorColor` or `setErrorColor()` in java code.
   
-  NOTE: Max Characters may increase the View's height to the bottom.
-  
-  default error color:
+  NOTE: Min/Max Characters may increase the View's height to the bottom.
   
   ```java
+  app:minCharacters="5"
   app:maxCharacters="10"
   ```
+
+  default error color:
   
   ![MaxCharacters](https://github.com/rengwuxian/MaterialEditText/blob/master/images/max_characters.png)
 
