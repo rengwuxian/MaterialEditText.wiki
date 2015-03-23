@@ -10,8 +10,8 @@ First, place your EditText's in the layout. You can drag and drop them, you just
         android:ems="10"
         android:hint="@string/username_field_hint" // String that gets shown in/above the field
         android:inputType="textPersonName"
-        app:maxCharacters="20" // Max Characters allowed
-        app:floatingLabel="normal" // Label with gray color
+        app:met_maxCharacters="20" // Max Characters allowed
+        app:met_floatingLabel="normal" // Label with gray color
         />
 
     <com.rengwuxian.materialedittext.MaterialEditText
@@ -25,8 +25,8 @@ First, place your EditText's in the layout. You can drag and drop them, you just
         android:ems="10"
         android:hint="@string/password_field_hint" // String that gets shown in/above the field
         android:inputType="textPassword"
-        app:minCharacters="6" // Minimum of 6 Characters
-        app:floatingLabel="highlight" // Label with BaseColor
+        app:met_minCharacters="6" // Minimum of 6 Characters
+        app:met_floatingLabel="highlight" // Label with BaseColor
         />
 ```
 
