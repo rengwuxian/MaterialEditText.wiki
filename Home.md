@@ -12,26 +12,26 @@
   
 2. **Custom Base/Primary/Error Color**
 
-  Base color will be used as bottom line color, text color (reset alpha to 87%) and hint text color (reset alpha to 26%). You can use `app:baseColor` in xml or `setBaseColor()` in java code. If you haven't set a base color, black will be used.
+  Base color will be used as bottom line color, text color (reset alpha to 87%) and hint text color (reset alpha to 26%). You can use `app:met_baseColor` in xml or `setBaseColor()` in java code. If you haven't set a base color, black will be used.
 
-  Primary color will be used as the activated bottom line color, highlight floating label color, and singleline ellipsis color. You can use `app:primaryColor` in xml or `setPrimaryColor()` in java code. If you haven't set a primary color, the base color will be used.
+  Primary color will be used as the activated bottom line color, highlight floating label color, and singleline ellipsis color. You can use `app:met_primaryColor` in xml or `setPrimaryColor()` in java code. If you haven't set a primary color, the base color will be used.
   
   ```java
-  app:baseColor="#0056d3"
-  app:primaryColor="#982360"
-  app:errorColor="#ddaa00"
+  app:met_baseColor="#0056d3"
+  app:met_primaryColor="#982360"
+  app:met_errorColor="#ddaa00"
   ```
   
   ![BaseColor](https://github.com/rengwuxian/MaterialEditText/blob/master/images/custom_colors.png)
   
 3. **Floating Label**
 
-  There're 3 modes of floating label: `none`, `normal`, and `highlight`. You can use `app:floatingLabel` in xml or `setFloatingLabel()` in java code.
+  There're 3 modes of floating label: `none`, `normal`, and `highlight`. You can use `app:met_floatingLabel` in xml or `setFloatingLabel()` in java code.
   
   normal:
   
   ```java
-  app:floatingLabel="normal"
+  app:met_floatingLabel="normal"
   ```
   
   ![FloatingLabel](https://github.com/rengwuxian/MaterialEditText/blob/master/images/floating_label.png)
@@ -39,7 +39,7 @@
   highlight:
   
   ```java
-  app:floatingLabel="highlight"
+  app:met_floatingLabel="highlight"
   ```
   
   ![HighlightFloatingLabel](https://github.com/rengwuxian/MaterialEditText/blob/master/images/highlight.png)
@@ -47,32 +47,32 @@
   custom floating label text:
   
   ```java
-  app:floatingLabelText="XXX"
+  app:met_floatingLabelText="XXX"
   ```
 
   ![CustomFloatingLabelText](https://github.com/rengwuxian/MaterialEditText/blob/master/images/custom_floating_label_text.png)
   
 4. **Single Line Ellipsis**
 
-  Use `app:singleLineEllipsis=true` int xml or `setSingleLineEllipsis()` in java code to enable the ellipsis for when some texts scroll left. Touching the ellipsis jumps the cursor back to the beginning of the string. `android:singleLine` will be set true automatically when `app:singleLineEllipsis` is enabled.
+  Use `app:met_singleLineEllipsis=true` int xml or `setSingleLineEllipsis()` in java code to enable the ellipsis for when some texts scroll left. Touching the ellipsis jumps the cursor back to the beginning of the string. `android:singleLine` will be set true automatically when `app:met_singleLineEllipsis` is enabled.
   
   _NOTE: Single Line Ellipsis may increase the View's height to the bottom._
   
   ```java
-  app:singleLineEllipsis="true"
+  app:met_singleLineEllipsis="true"
   ```
   
   ![SingLineEllipsis](https://github.com/rengwuxian/MaterialEditText/raw/master/images/ellipsis.png)
   
 5. **Min and Max Characters**
 
-  Use `app:maxCharacters` in xml or `setMaxCharacters()` in java code to set the max characters count. The bottom line will turn red when exceeding max characters. 0, as default, means no max characters. You can also customize the error color using `app:errorColor` or `setErrorColor()` in java code.
+  Use `app:met_maxCharacters` in xml or `setMaxCharacters()` in java code to set the max characters count. The bottom line will turn red when exceeding max characters. 0, as default, means no max characters. You can also customize the error color using `app:met_errorColor` or `setErrorColor()` in java code.
   
   NOTE: Min/Max Characters may increase the View's height to the bottom.
   
   ```java
-  app:minCharacters="5"
-  app:maxCharacters="10"
+  app:met_minCharacters="5"
+  app:met_maxCharacters="10"
   ```
 
   default error color:
@@ -86,7 +86,7 @@
   helper text:
 
   ```java
-  app:helperText="Integer"
+  app:met_helperText="Integer"
   ```
 
   error text:
@@ -110,7 +110,7 @@
   floating label, error/helper text, character counter, etc.
 
   ```java
-  app:accentTypeface="fonts/Roboto-LightItalic.ttf"
+  app:met_accentTypeface="fonts/Roboto-LightItalic.ttf"
   ```
 
   ![CustomAccentTypeface](https://github.com/rengwuxian/MaterialEditText/blob/master/images/custom_accent_typeface.png)
@@ -118,7 +118,7 @@
 8. **Hide Underline**
 
   ```java
-  app:hideUnderline="true"
+  app:met_hideUnderline="true"
   ```
 
   ![HideUnderLine](https://github.com/rengwuxian/MaterialEditText/blob/master/images/hide_underline.png)
