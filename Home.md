@@ -148,7 +148,7 @@
 
 `met_baseColor`: The base color of the line and all the texts in non-focus state. Black as default.
 
-`met_primaryColor`: The highlight color of the line, and the floating label (if the floatingLabel is set to true).
+`met_primaryColor`: The highlight color of the line, and the floating label (if the met_floatingLabel is set to true). Using baseColor as default.
 
 `met_textColor`: Same meaning as `android:textColor`. Just use this instead.
 
@@ -164,13 +164,13 @@
 
 `met_floatingLabelTextSize`: The floating label's text size. 12sp by default.
 
-`met_floatingLabelTextColor`: The floating label's text color. Using baseColor by default.
+`met_floatingLabelTextColor`: The floating label's text color. Using translucent baseColor by default.
 
 `met_floatingLabelPadding`: Padding between the main text and the floating label.
 
-`met_floatingLabelAnimating`: Whether use animation to show/hide the floating label. true by default.
+`met_floatingLabelAnimating`: Whether use animation to show/hide the floating label. True by default.
 
-`met_floatingLabelAlwaysShown`: Always show the floating label, instead of animating it in/out.
+`met_floatingLabelAlwaysShown`: Always show the floating label, instead of animating it in/out. False as default.
 
 #### Characters counter
 
@@ -182,13 +182,13 @@
 
 `met_helperText`: Helper text at the bottom.
 
-`met_helperTextAlwaysShown`: Always show the helper text, no matter if the edit text is focused.
+`met_helperTextAlwaysShown`: Always show the helper text, no matter if the edit text is focused. False as default.
 
 `met_helperTextColor`: Helper text color.
 
-`met_errorColor`: The color for when something is wrong.(e.g. exceeding max characters).
+`met_errorColor`: Error text's color.
 
-`met_bottomTextSize`: The bottom texts' size. 12sp by default.
+`met_bottomTextSize`: The bottom texts(helper/error text)' size. 12sp by default.
 
 `met_minBottomTextLines`: Reserved bottom text lines count, no matter if there is some helper/error text.
 
@@ -200,8 +200,6 @@
 
 #### Material Design icon
 
-`met_hideUnderline`: If the underline should be hidden.
-
 `met_iconLeft`: Left Material Design icon.
 
 `met_iconRight`: Right Material Design icon.
@@ -210,11 +208,13 @@
 
 #### Others
 
-`met_autoValidate`: Auto validate.
+`met_hideUnderline`: If the underline should be hidden. False as default.
 
-`met_singleLineEllipsis`: Whether to show the bottom ellipsis in singleLine mode.
+`met_autoValidate`: Auto validate. False as default.
 
-`met_clearButton`: Whether to show the clear button.
+`met_singleLineEllipsis`: Whether to show the bottom ellipsis in singleLine mode. False as default.
+
+`met_clearButton`: Whether to show the clear button. False as default.
 
 ## AutoCompleteTextView support
 
