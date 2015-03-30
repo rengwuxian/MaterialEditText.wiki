@@ -144,7 +144,7 @@
 
 ## All attributes
 
-### General colors
+#### General colors
 
 `met_baseColor`: The base color of the line and all the texts in non-focus state. Black as default.
 
@@ -156,7 +156,7 @@
 
 `met_underlineColor`: Custom underline's color.
 
-### Floating label
+#### Floating label
 
 `met_floatingLabel`: How the floating label should be shown. Options: none, normal, highlight. None as default.
 
@@ -172,13 +172,13 @@
 
 `met_floatingLabelAlwaysShown`: Always show the floating label, instead of animating it in/out.
 
-### Characters counter
+#### Characters counter
 
 `met_minCharacters`: Min characters count limit. 0 as default.
 
 `met_maxCharacters`: Max Characters count limit. 0 means no limit. 0 as default.
 
-### Helper/Error text
+#### Helper/Error text
 
 `met_helperText`: Helper text at the bottom.
 
@@ -192,13 +192,13 @@
 
 `met_minBottomTextLines`: Reserved bottom text lines count, no matter if there is some helper/error text.
 
-### Typeface
+#### Typeface
 
 `met_typeface`: Font used for the main texts.
 
 `met_accentTypeface`: Font used for the accent texts.
 
-### Material Design icon
+#### Material Design icon
 
 `met_hideUnderline`: If the underline should be hidden.
 
@@ -208,7 +208,7 @@
 
 `met_iconPadding`: Padding between the icon(s) and the main area. 16dp by default, following Google's Material Design Spec.
 
-### Others
+#### Others
 
 `met_autoValidate`: Auto validate.
 
