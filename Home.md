@@ -10,18 +10,20 @@
   ```
   ![Basic](https://github.com/rengwuxian/MaterialEditText/blob/master/images/basic.png)
   
-2. **Custom Base/Primary/Error Color**
+2. **Custom Colors**
 
   Base color will be used as bottom line color, text color (reset alpha to 87%) and hint text color (reset alpha to 26%). You can use `app:met_baseColor` in xml or `setBaseColor()` in java code. If you haven't set a base color, black will be used.
 
   Primary color will be used as the activated bottom line color, highlight floating label color, and singleline ellipsis color. You can use `app:met_primaryColor` in xml or `setPrimaryColor()` in java code. If you haven't set a primary color, the base color will be used.
+
+  You can also customize other colors, such as floating label color, helper text color, error color, underline color, etc. It's important to not that you should use `met_textColor` and `met_textColorHint` instead of the built-in `android:textColor` and `android:textColorHint`, if you want to custom the main text's or the hint text's color.
   
   ```java
   app:met_baseColor="#0056d3"
   app:met_primaryColor="#982360"
   app:met_errorColor="#ddaa00"
   ```
-  
+   
   ![BaseColor](https://github.com/rengwuxian/MaterialEditText/blob/master/images/custom_colors.png)
   
 3. **Floating Label**
