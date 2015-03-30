@@ -136,10 +136,14 @@
   Complex:
   ```java
   et.addValidator(new CustomValidator1())
-        .addValidator(new CustomValidator2())
-        .addValidator(new RegexpValidator("Only Integer Valid!", "\\d+"));
+  .addValidator(new CustomValidator2())
+  .addValidator(new RegexpValidator("Only Integer Valid!", "\\d+"));
   ```
 
 ## AutoCompleteTextView support
 
 Just use `MaterialAutoCompleteTextView` instead of `MaterialEditText`.
+
+## MultiAutoCompleteTextView support
+
+Just use `MaterialMultiAutoCompleteTextView` instead of `MaterialEditText`.
