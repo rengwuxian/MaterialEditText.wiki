@@ -1,3 +1,8 @@
+## NOTE: 2.0 is NOT BACKWARDS COMPATIBLE. If you're already using 1.x of MaterialEditText, better to see the differences:
+
+* To avoid conflicts with stock/third party libraries, v2.0 give every attribute a prefix `met_`.
+* New rule of baseColor's default value. Old default value: fetch the window's background color and calculate a contrasting color (black or white). New default value: always black.
+
 ## Features and Usage
 1. **Basic**
 
