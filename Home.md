@@ -144,6 +144,8 @@
 
 ## All attributes
 
+### General colors
+
 `met_baseColor`: The base color of the line and all the texts in non-focus state. Black as default.
 
 `met_primaryColor`: The highlight color of the line, and the floating label (if the floatingLabel is set to true).
@@ -151,6 +153,10 @@
 `met_textColor`: Same meaning as `android:textColor`. Just use this instead.
 
 `met_textColorHint`: Same meaning as `android:textColorHint`. Just use this instead.
+
+`met_underlineColor`: Custom underline's color.
+
+### Floating label
 
 `met_floatingLabel`: How the floating label should be shown. Options: none, normal, highlight. None as default.
 
@@ -166,9 +172,13 @@
 
 `met_floatingLabelAlwaysShown`: Always show the floating label, instead of animating it in/out.
 
+### Characters counter
+
 `met_minCharacters`: Min characters count limit. 0 as default.
 
 `met_maxCharacters`: Max Characters count limit. 0 means no limit. 0 as default.
+
+### Helper/Error text
 
 `met_helperText`: Helper text at the bottom.
 
@@ -182,23 +192,27 @@
 
 `met_minBottomTextLines`: Reserved bottom text lines count, no matter if there is some helper/error text.
 
-`met_singleLineEllipsis`: Whether to show the bottom ellipsis in singleLine mode.
+### Typeface
 
 `met_typeface`: Font used for the main texts.
 
 `met_accentTypeface`: Font used for the accent texts.
 
-`met_underlineColor`: Custom underline's color.
+### Material Design icon
 
 `met_hideUnderline`: If the underline should be hidden.
-
-`met_autoValidate`: Auto validate.
 
 `met_iconLeft`: Left Material Design icon.
 
 `met_iconRight`: Right Material Design icon.
 
 `met_iconPadding`: Padding between the icon(s) and the main area. 16dp by default, following Google's Material Design Spec.
+
+### Others
+
+`met_autoValidate`: Auto validate.
+
+`met_singleLineEllipsis`: Whether to show the bottom ellipsis in singleLine mode.
 
 `met_clearButton`: Whether to show the clear button.
 
