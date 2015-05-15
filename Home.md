@@ -21,7 +21,7 @@
 
   Primary color will be used as the activated bottom line color, highlight floating label color, and singleline ellipsis color. You can use `app:met_primaryColor` in xml or `setPrimaryColor()` in java code. If you haven't set a primary color, the base color will be used.
 
-  You can also customize other colors, such as floating label color, helper text color, error color, underline color, etc. It's important to not that you should use `met_textColor` and `met_textColorHint` instead of the built-in `android:textColor` and `android:textColorHint`, if you want to custom the main text's or the hint text's color.
+  You can also customize other colors, such as floating label color, helper text color, error color, underline color, etc. It's important to note that you should use `met_textColor` and `met_textColorHint` instead of the built-in `android:textColor` and `android:textColorHint`, if you want to custom the main text's or the hint text's color.
   
   ```java
   app:met_baseColor="#0056d3"
